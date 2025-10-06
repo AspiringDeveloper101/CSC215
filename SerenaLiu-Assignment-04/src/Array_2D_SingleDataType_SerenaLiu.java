@@ -4,7 +4,7 @@ import java.util.Arrays;
  *
  * File: Array_2D_SingleDataType_SerenaLiu
  * By: Serena Liu
- * Date: 10/05/2025
+ * Date: 10/09/2025
  *
  * Description: This program uses two arrays, implemented in 2
  * different methods, to display the alphabet. The program also
